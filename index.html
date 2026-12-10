@@ -28,7 +28,7 @@
     var w = document.getElementById('w');
     if (w) w.innerHTML = msg + '<br><a href="' + location.href + '">إعادة المحاولة</a>';
   }
-  if (page !== 'book' && page !== 'docs') { location.replace(EXEC + location.search); return; }
+  if (page !== 'book' && page !== 'docs' && page !== 'app') { location.replace(EXEC + location.search); return; }
   function runner(ok, bad) {
     return new Proxy({}, { get: function (t, k) {
       if (k === 'withSuccessHandler') return function (h) { return runner(h, bad); };
@@ -61,3 +61,4 @@
 </script>
 </body>
 </html>
+
