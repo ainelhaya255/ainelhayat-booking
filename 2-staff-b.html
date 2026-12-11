@@ -1,0 +1,200 @@
+<!doctype html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>صفحة الموظفين (اتجاه ب) — مستشفى عين الحياة التخصصي</title>
+<style>
+:root{--g:#17603C;--tint:#EDF4EF;--bg:#FFFFFF;--ink:#12211A;--mut:#5E6F65;--line:#E3EAE6;--amber:#FBF0D7;--warn:#7A5200;--red:#982B2B}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'SF Arabic','Segoe UI','Noto Sans Arabic','Noto Naskh Arabic',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:520px;margin:0 auto;padding:0 14px 40px}
+.top{display:flex;align-items:center;gap:10px;padding:14px 0 10px}
+.top img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.top b{display:block;font-size:15px;font-weight:700}
+.top span{display:block;font-size:12px;color:var(--mut)}
+.pv{background:var(--amber);color:var(--warn);font-size:12.5px;padding:8px 12px;border-radius:10px;display:flex;gap:6px;align-items:center;margin-bottom:12px}
+.date{font-size:13px;color:var(--mut);margin:2px 0 14px}
+.date b{color:var(--ink);font-size:15px;font-weight:700;display:block}
+.search{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:16px}
+.search input{border:0;outline:0;font:inherit;width:100%;background:none}
+.search input::placeholder{color:#9AA8A0}
+h3.grp{font-size:13px;color:var(--mut);margin:20px 0 8px;font-weight:600;display:flex;align-items:center;gap:6px}
+h3.grp::after{content:"";flex:1;height:1px;background:var(--line)}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:flex;align-items:center;gap:9px;min-height:64px;padding:12px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fff;font-size:15px;font-weight:600}
+.btn .ic{width:36px;height:36px;border-radius:10px;background:var(--tint);color:var(--g);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.btn .t{min-width:0}
+.btn .t small{display:block;font-size:11.5px;color:var(--mut);font-weight:400}
+.btn.pri{background:var(--g);border-color:var(--g);color:#fff}
+.btn.pri .ic{background:rgba(255,255,255,.16);color:#fff}
+.btn.pri .t small{color:rgba(255,255,255,.8)}
+.btn.on{border-color:var(--g);box-shadow:inset 0 0 0 1px var(--g)}
+.panel{border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin-top:10px}
+.panel-h{display:flex;align-items:center;gap:8px;padding:14px;font-size:15px;font-weight:600;width:100%}
+.panel-h .cnt{margin-inline-start:auto;font-size:12px;color:var(--mut);font-weight:400}
+.panel-h .chev{transition:none;color:var(--mut)}
+.acc-body{border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:11px;padding:13px 14px;border-bottom:1px solid #F0F4F2;min-height:62px}
+.row:last-child{border-bottom:0}
+.row .q{width:36px;height:36px;border-radius:11px;background:var(--tint);color:var(--g);display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
+.row .g{flex:1;min-width:0}
+.row .g b{display:block;font-size:15px;font-weight:600}
+.row .g span{display:block;font-size:12px;color:var(--mut)}
+.bd{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.bd-ok{background:#E8F5EE;color:var(--g)}
+.bd-wait{background:var(--tint);color:#2C5B45}
+.bd-no{background:#F4F0E4;color:#7A5200}
+.bd-cx{background:#FBEDED;color:var(--red)}
+.act{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:13px;color:#9AA8A0;cursor:not-allowed;background:#FAFBFA;flex:1}
+.act .lb{font-size:10px;background:var(--amber);color:var(--warn);border-radius:5px;padding:1px 5px}
+.acts{display:flex;gap:7px;padding:0 14px 13px}
+.mut{font-size:12px;color:var(--mut)}
+.empty{text-align:center;color:var(--mut);font-size:13px;padding:20px}
+.now{background:var(--g);color:#fff;border-radius:16px;padding:16px;margin-top:12px}
+.now .k{font-size:12px;opacity:.85}
+.now .n{font-size:20px;font-weight:700;margin-top:2px}
+.now .m{font-size:12.5px;opacity:.9}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.kv div{border:1.5px solid var(--line);border-radius:14px;padding:12px}
+.kv b{display:block;font-size:22px;font-weight:700;color:var(--g)}
+.kv span{font-size:12px;color:var(--mut)}
+.foot{text-align:center;color:var(--mut);font-size:11.5px;margin-top:22px;line-height:1.7}
+</style></head><body>
+<div class="wrap">
+  <div class="top"><img src="data:image/jpeg;base64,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" alt="شعار المستشفى">
+    <div><b>مستشفى عين الحياة التخصصي</b><span>صفحة الموظفين · مدير النظام</span></div></div>
+  <div class="pv"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> معاينة تصميم — بيانات وهمية، كل الأزرار اللي بتكتب أو تلغي معطّلة</div>
+  <div class="date"><b>الجمعة 11 ديسمبر 2026</b>12 حجز النهاردة · 2 حضر · 7 في الانتظار</div>
+
+  <div class="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="دورّ على مريض بالاسم أو الموبايل"></div>
+
+  <h3 class="grp">الحجوزات</h3>
+  <div class="big">
+    <button class="btn pri on" data-open="p-day"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span><span class="t">حجوزات اليوم<small>12 حجز · 2 حضر</small></span></button>
+    <button class="btn" data-open="p-screen"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span class="t">شاشة الانتظار<small>7 حالة مؤكدة</small></span></button>
+  </div>
+  <div class="panel" id="p-day"><div class="panel-h">حجوزات اليوم <span class="cnt">الجمعة 11 ديسمبر 2026</span></div>
+    <div class="acc-body"><div class="row" data-srow data-t="محمد أحمد السيد" data-p="01001234567"><div class="q">1</div><div class="g"><b>محمد أحمد السيد</b><span>د. أحمد التوني · جراحة أورام</span><span>الأوراق: جاهز</span></div><span class="bd bd-ok">حضر</span></div>
+<div class="row" data-srow data-t="سعاد إبراهيم حسن" data-p="01122334455"><div class="q">2</div><div class="g"><b>سعاد إبراهيم حسن</b><span>د. أحمد التوني · جراحة أورام</span><span>الأوراق: جاهز</span></div><span class="bd bd-ok">حضر</span></div>
+<div class="row" data-srow data-t="علي محمود عبد الله" data-p="01233445566"><div class="q">3</div><div class="g"><b>علي محمود عبد الله</b><span>د. أحمد التوني · جراحة أورام</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row" data-srow data-t="هدى مصطفى كامل" data-p="01099887766"><div class="q">4</div><div class="g"><b>هدى مصطفى كامل</b><span>د. أحمد التوني · جراحة أورام</span><span>الأوراق: جاهز</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row" data-srow data-t="إبراهيم فتحي رجب" data-p="01555667788"><div class="q">5</div><div class="g"><b>إبراهيم فتحي رجب</b><span>د. أحمد التوني · جراحة أورام</span></div><span class="bd bd-no">لم يحضر</span></div>
+<div class="row" data-srow data-t="نهى سامي عبد الرحمن" data-p="01277889900"><div class="q">6</div><div class="g"><b>نهى سامي عبد الرحمن</b><span>د. أحمد التوني · جراحة أورام</span><span style="color:#982B2B">سبب الإلغاء: المريض طلب التأجيل</span></div><span class="bd bd-cx">ملغي</span></div>
+<div class="row" data-srow data-t="كريم حسام الدين" data-p="01066554433"><div class="q">7</div><div class="g"><b>كريم حسام الدين</b><span>د. منى الشريف · باطنة</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row" data-srow data-t="أمل صبري يوسف" data-p="01188990011"><div class="q">8</div><div class="g"><b>أمل صبري يوسف</b><span>د. منى الشريف · باطنة</span><span>الأوراق: جاهز</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row" data-srow data-t="حسن عبد العظيم" data-p="01211223344"><div class="q">9</div><div class="g"><b>حسن عبد العظيم</b><span>د. منى الشريف · باطنة</span><span>الأوراق: مرفوض</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row" data-srow data-t="سلمى عادل فهمي" data-p="01033445599"><div class="q">10</div><div class="g"><b>سلمى عادل فهمي</b><span>د. منى الشريف · باطنة</span><span style="color:#982B2B">سبب الإلغاء: تغيير الطبيب المعالج</span></div><span class="bd bd-cx">ملغي</span></div>
+<div class="row" data-srow data-t="ياسر محمد الشاذلي" data-p="01566778899"><div class="q">11</div><div class="g"><b>ياسر محمد الشاذلي</b><span>د. أحمد التوني · جراحة أورام</span><span>الأوراق: جاهز</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row" data-srow data-t="فاطمة الزهراء سعد" data-p="01199887755"><div class="q">12</div><div class="g"><b>فاطمة الزهراء سعد</b><span>د. منى الشريف · باطنة</span></div><span class="bd bd-wait">مؤكد</span></div><div class="empty" id="q-empty" hidden>مفيش نتايج مطابقة</div></div>
+  </div>
+  <div class="panel" id="p-screen" hidden><div class="panel-h">شاشة الانتظار <span class="cnt">7 في الانتظار</span></div>
+    <div class="acc-body">
+      <div class="now"><div class="k">داخل الكشف الآن</div><div class="n">علي محمود عبد الله</div><div class="m">د. أحمد التوني · الدور 3</div></div>
+      <div class="row"><div class="q">3</div><div class="g"><b>علي محمود عبد الله</b><span>د. أحمد التوني · جراحة أورام</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row"><div class="q">4</div><div class="g"><b>هدى مصطفى كامل</b><span>د. أحمد التوني · جراحة أورام</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row"><div class="q">7</div><div class="g"><b>كريم حسام الدين</b><span>د. منى الشريف · باطنة</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row"><div class="q">8</div><div class="g"><b>أمل صبري يوسف</b><span>د. منى الشريف · باطنة</span></div><span class="bd bd-wait">مؤكد</span></div>
+<div class="row"><div class="q">9</div><div class="g"><b>حسن عبد العظيم</b><span>د. منى الشريف · باطنة</span></div><span class="bd bd-wait">مؤكد</span></div>
+    </div>
+  </div>
+
+  <h3 class="grp">الأوراق</h3>
+  <div class="big">
+    <button class="btn" data-open="p-paper"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><span class="t">مراجعة الأوراق<small>5 جاهز · 3 بانتظار</small></span></button>
+    <button class="btn" data-open="p-audit"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg></span><span class="t">مراجعة الإلغاءات<small>2 حجز ملغي</small></span></button>
+  </div>
+  <div class="panel" id="p-paper" hidden><div class="panel-h">مراجعة الأوراق <span class="cnt">3 بانتظار المراجعة</span></div>
+    <div class="acc-body">
+      <div class="row"><div class="q">1</div><div class="g"><b>محمد أحمد السيد</b><span>د. أحمد التوني · الأوراق: جاهز</span></div><span class="bd bd-ok">جاهز</span></div>
+<div class="row"><div class="q">2</div><div class="g"><b>سعاد إبراهيم حسن</b><span>د. أحمد التوني · الأوراق: جاهز</span></div><span class="bd bd-ok">جاهز</span></div>
+<div class="row"><div class="q">3</div><div class="g"><b>علي محمود عبد الله</b><span>د. أحمد التوني · الأوراق: بانتظار</span></div><span class="bd bd-wait">بانتظار</span></div>
+<div class="row"><div class="q">4</div><div class="g"><b>هدى مصطفى كامل</b><span>د. أحمد التوني · الأوراق: جاهز</span></div><span class="bd bd-ok">جاهز</span></div>
+<div class="row"><div class="q">7</div><div class="g"><b>كريم حسام الدين</b><span>د. منى الشريف · الأوراق: بانتظار</span></div><span class="bd bd-wait">بانتظار</span></div>
+<div class="row"><div class="q">8</div><div class="g"><b>أمل صبري يوسف</b><span>د. منى الشريف · الأوراق: جاهز</span></div><span class="bd bd-ok">جاهز</span></div>
+<div class="row"><div class="q">9</div><div class="g"><b>حسن عبد العظيم</b><span>د. منى الشريف · الأوراق: مرفوض</span></div><span class="bd bd-cx">مرفوض</span></div>
+<div class="row"><div class="q">11</div><div class="g"><b>ياسر محمد الشاذلي</b><span>د. أحمد التوني · الأوراق: جاهز</span></div><span class="bd bd-ok">جاهز</span></div>
+<div class="row"><div class="q">12</div><div class="g"><b>فاطمة الزهراء سعد</b><span>د. منى الشريف · الأوراق: بانتظار</span></div><span class="bd bd-wait">بانتظار</span></div>
+    </div>
+  </div>
+  <div class="panel" id="p-audit" hidden><div class="panel-h">مراجعة الإلغاءات <span class="cnt">2 حجز</span></div>
+    <div class="acc-body">
+      <div class="row"><div class="q">6</div><div class="g"><b>نهى سامي عبد الرحمن</b><span>د. أحمد التوني</span><span style="color:#982B2B">المريض طلب التأجيل</span></div><span class="bd bd-cx">ملغي</span></div>
+<div class="row"><div class="q">10</div><div class="g"><b>سلمى عادل فهمي</b><span>د. منى الشريف</span><span style="color:#982B2B">تغيير الطبيب المعالج</span></div><span class="bd bd-cx">ملغي</span></div>
+    </div>
+  </div>
+
+  <h3 class="grp">الإدارة</h3>
+  <div class="big">
+    <button class="btn" data-open="p-users"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.2 2.7-5 6-5s6 1.8 6 5"/><path d="M16 11a3 3 0 1 0 0-6"/><path d="M18 20c0-2.4-1-4-2.6-4.6"/></svg></span><span class="t">إدارة الحسابات<small>5 حساب</small></span></button>
+    <button class="btn" data-open="p-stats"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="t">لوحة الأرقام<small>نسبة الحضور 17%</small></span></button>
+  </div>
+  <div class="panel" id="p-users" hidden><div class="panel-h">إدارة الحسابات <span class="cnt">5 حساب</span></div>
+    <div class="acc-body"><div class="row"><div class="q">م</div><div class="g"><b>مدير النظام</b><span>admin · مدير</span></div><button class="act" style="flex:0 0 auto;min-height:38px" disabled>تصفير <span class="lb">معاينة</span></button></div>
+<div class="row"><div class="q">ا</div><div class="g"><b>استقبال الدور الأول</b><span>reception1 · استقبال</span></div><button class="act" style="flex:0 0 auto;min-height:38px" disabled>تصفير <span class="lb">معاينة</span></button></div>
+<div class="row"><div class="q">د</div><div class="g"><b>د. أحمد التوني</b><span>tony · عيادة</span></div><button class="act" style="flex:0 0 auto;min-height:38px" disabled>تصفير <span class="lb">معاينة</span></button></div>
+<div class="row"><div class="q">ح</div><div class="g"><b>حسابات المستشفى</b><span>accounts · حسابات</span></div><button class="act" style="flex:0 0 auto;min-height:38px" disabled>تصفير <span class="lb">معاينة</span></button></div>
+<div class="row"><div class="q">ش</div><div class="g"><b>شاشة الانتظار</b><span>screen · شاشة</span></div><button class="act" style="flex:0 0 auto;min-height:38px" disabled>تصفير <span class="lb">معاينة</span></button></div></div>
+  </div>
+  <div class="panel" id="p-stats" hidden><div class="panel-h">لوحة الأرقام <span class="cnt">الجمعة 11 ديسمبر 2026</span></div>
+    <div class="acc-body">
+      <div class="kv" style="padding:12px">
+        <div><b>12</b><span>حجوزات اليوم</span></div>
+        <div><b>17%</b><span>نسبة الحضور</span></div>
+        <div><b>2</b><span>إلغاءات</span></div>
+        <div><b>5</b><span>أوراق جاهزة</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:16px"><div class="panel-h">إجراءات سريعة</div>
+    <div class="acts" style="padding:12px 14px">
+      <button class="act" disabled>تغيير كلمة المرور <span class="lb">معاينة</span></button>
+      <button class="act" disabled>خروج <span class="lb">معاينة</span></button>
+    </div>
+  </div>
+
+  <div class="foot">مستشفى عين الحياة التخصصي · صفحة الموظفين<br>نسخة معاينة للتصميم — مفيش أي بيانات حقيقية ومفيش أي تعديل على النظام</div>
+</div>
+<script>
+(function(){
+  var views = ['day','search','paper','audit','screen','users','stats'];
+  function q(s,r){return (r||document).querySelector(s);}
+  function qa(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+  function show(v){
+    views.forEach(function(k){
+      var el = document.getElementById('v-'+k); if(!el) return;
+      el.hidden = (k !== v);
+    });
+    qa('[data-go]').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-go')===v); });
+    window.scrollTo(0,0);
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-go]');
+    if(t){ show(t.getAttribute('data-go')); return; }
+    var op = e.target.closest('[data-open]');
+    if(op){
+      var pid = op.getAttribute('data-open'); var p = document.getElementById(pid);
+      if(p){ p.hidden = !p.hidden; op.classList.toggle('on', !p.hidden); }
+      return;
+    }
+  });
+  var si = q('#q');
+  if(si){
+    si.addEventListener('input', function(){
+      var v = si.value.trim();
+      var rows = qa('[data-srow]');
+      var shown = 0;
+      rows.forEach(function(r){
+        var hit = !v || r.getAttribute('data-t').indexOf(v) > -1 || r.getAttribute('data-p').indexOf(v) > -1;
+        r.hidden = !hit; if(hit) shown++;
+      });
+      var em = q('#q-empty'); if(em) em.hidden = shown > 0;
+    });
+  }
+  show('day');
+})();
+</script>
+</body></html>
